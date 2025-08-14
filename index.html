@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WEBPRO | BCA Degree Hub</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <style>
+        /* Import the Inter font from Google Fonts */
+        
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0e1015;
+            color: white;
+            scroll-behavior: smooth;
+            position: relative;
+        }
+        /* Container for the background video/image */
+        
+        .background-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -10;
+        }
+        /* Styling for the video/image element to cover the entire viewport */
+        
+        #background-element {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.4) saturate(1.2);
+        }
+        /* Overlay for the content to sit on top of the video/image */
+        
+        .content-overlay {
+            position: relative;
+            z-index: 1;
+        }
+        /* Styling for the main content sections to provide a blurred background */
+        
+        #resources {
+            background-color: rgba(15, 17, 23, 0.8);
+            backdrop-filter: blur(5px);
+        }
+        /* Card styling for subject resources */
+        
+        .modal-papers-card {
+            background-color: #1a1d25;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease;
+        }
+        /* Hover effect for the subject cards */
+        
+        .modal-papers-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3), 0 4px 6px -2px rgba(59, 130, 246, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-[#0e1015] text-white scroll-smooth">
+
+
+    <div class="background-container">
+        <video autoplay muted loop id="background-element">
+            <source src="172655-847860558_large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>     </div>
+
+
+    <div class="content-overlay">
+
+    
+        <nav class="bg-gray-900/80 backdrop-blur-sm fixed top-0 w-full z-20">
+        
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+                <div class="flex items-center justify-between h-16">
+                
+                    <div class="flex items-center">
+                        <a href="#" class="text-xl font-bold text-white">WEBPRO</a>                     </div>
+                
+                    <div class="hidden md:block">
+                    
+                        <div class="ml-10 flex items-baseline space-x-4">
+                            <a href="#" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">HOME</a>                             <a href="#first-semester-resources" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">FIRST SEMESTER</a>                                                        <a href="#resources" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">SECOND SEMESTER</a>                             <a href="#labs-assignments"
+                                class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium">LABS & ASSIGNMENTS</a>                         </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+    
+        <section class="min-h-screen flex flex-col justify-center items-center px-6 text-center pt-24">
+        
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-extrabold leading-tight tracking-tight">
+                TO MAKE <span class="text-blue-400">MORE PROFESSIONAL </span> & <span class="bg-gradient-to-r from-blue-500 to-indigo-600 px-3 py-1 rounded-xl text-white inline-block">BCA</span><br /> come together to
+                <span
+                    class="text-purple-400">succeed</span>
+                    </h1>
+        
+            <p class="text-gray-400 text-lg md:text-xl mt-6 max-w-2xl">
+                Track your BCA DEGREE, explore subject resources, and build your future — all in one place.             </p>
+            <a href="#first-semester-resources" class="mt-8 bg-blue-600 hover:bg-blue-700 text-white font-medium text-lg py-3 px-6 rounded-xl shadow-lg transition duration-300">
+                Explore Resources
+            </a>         </section>
+
+
+    
+        <section id="first-semester-resources" class="px-6 py-20 bg-[#0f1117]/80 backdrop-blur-sm">
+        
+            <div class="text-center mb-12">
+            
+                <h2 class="text-4xl font-extrabold mb-2">📚 First Semester Resources</h2>
+            
+                <p class="text-gray-400 text-lg">explore notes & materials</p>
+                </div>
+
+        
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-cyan-400">All Subjects Modal Papers</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="24BC1T03(Fundamentals of Commerce) Model Question Paper.docx" download class="hover:text-white underline">📄 COMMERCE</a></li>
+                    
+                        <li><a href="24BC1T04(Digital Logic Design) Model Question Paper.docx" download class="hover:text-white underline">📄 DIGITAL LOGIC DESIGN</a></li>
+                    
+                        <li><a href="24BC1T02(Computer Fundamentals) Model Question Paper - Copy.docx" download class="hover:text-white underline">📄 COMPUTER FUNDAMENTALS</a></li>
+                    
+                        <li><a href="24BC1T01(Communicative English) Model Question Paper.docx" download class="hover:text-white underline">📄 Communicative English</a></li>
+                    
+                        <li><a href="24BC1T05(Programming in C) Model Question Paper.docx" download class="hover:text-white underline">📄 Programming WITH C</a></li>
+                    
+                        <li><a href="24BC1T06(Numerical and Statistical Methods) Model Question Paper.docx" download class="hover:text-white underline">📄 NSM</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-blue-400">COMPUTER FUNDAMENTALS</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="Unit-1(Computer Fundamentals).pdf" download class="hover:text-white underline">📁 Unit I — Download PDF</a></li>
+                    
+                        <li><a href="Computer Fundamentals(UNIT-2).pdf" download class="hover:text-white underline">📁 Unit II — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-3(MS WORD, EXCEL, POWERPOINT).pdf" download class="hover:text-white underline">📁 Unit III — Download PDF</a></li>
+                    
+                        <li><a href="Computer Fundamentals UNIT -4.pdf" download class="hover:text-white underline">📁 Unit IV — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-5(Computer Fundamentals).pdf" download class="hover:text-white underline">📁 Unit V — Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-green-400">DIGITAL LOGIC DESIGN</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="24BC1T04(Digital Logic Design) Model Question Paper.docx" download class="hover:text-white underline">📄 Model Question Paper</a></li>
+                    
+                        <li><a href="SEM-I DLD UNIT-I.pdf" download class="hover:text-white underline">📁 Unit I — Download PDF</a></li>
+                    
+                        <li><a href="DLD-2.pdf" download class="hover:text-white underline">📁 Unit II — Download PDF</a></li>
+                    
+                        <li><a href="DLD-3.pdf" download class="hover:text-white underline">📁 Unit III — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-IV(DLD).pdf" download class="hover:text-white underline">📁 Unit IV — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-V(ASYNCHRONOUS) - (1).pdf" download class="hover:text-white underline">📁 Unit V — Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-pink-400">Programming WITH C</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="24BC1T05(Programming in C) Model Question Paper.docx" download class="hover:text-white underline">📄 Model Question Paper</a></li>
+                    
+                        <li><a href="UNIT -1 INTRODUCTION TO PROGRAMMMING.pdf" download class="hover:text-white underline">📁 Unit I — Download PDF</a></li>
+                    
+                        <li><a href="UNIT -2 CONTROL STRUCTURES.pdf" download class="hover:text-white underline">📁 Unit II — Download PDF</a></li>
+                    
+                        <li><a href="UNIT -3 ARRAYS AND STRINGS.pdf" download class="hover:text-white underline">📁 Unit III — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-4 POINTERS & User Defined Data types.pdf" download class="hover:text-white underline">📁 Unit IV — Download PDF</a></li>
+                    
+                        <li><a href="UNIT -5 FUNCTIONS & FILE HANDLING.pdf" download class="hover:text-white underline">📁 Unit V — Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-yellow-300">Communicative English</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="24BC1T01(Communicative English) Model Question Paper.docx" download class="hover:text-white underline">📄 Model Question Paper</a></li>
+                    
+                        <li><a href="The Power of Intrapersonal Communication.docx" download class="hover:text-white underline">📝 The Power of Intrapersonal Communication</a></li>
+                    
+                        <li><a href="The Toys of Peace.docx" download class="hover:text-white underline">📝 The Toys of Peace</a></li>
+                    
+                        <li><a href="Elon Musk.docx" download class="hover:text-white underline">📝 Elon Musk</a></li>
+                    
+                        <li><a href="#" class="hover:text-white underline">✍️ DOWNLOAD Essays</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-purple-400">NSM</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="24BC1T06(Numerical and Statistical Methods) Model Question Paper.docx" download class="hover:text-white underline">📄 Model Question Paper</a></li>
+                    
+                        <li><a href="UNIT-I (Reference material NSM ).pdf" download class="hover:text-white underline">📁 Unit I — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-II (Reference material NSM).pdf" download class="hover:text-white underline">📁 Unit II — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-III (Reference material NSM).pdf" download class="hover:text-white underline">📁 Unit III — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-IV (Reference material NSM).pdf" download class="hover:text-white underline">📁 Unit IV — Download PDF</a></li>
+                    
+                        <li><a href="UNIT-V (Reference material NSM).pdf" download class="hover:text-white underline">📁 Unit V — Download PDF</a></li>
+                        </ul>
+                    </div>
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-orange-400">COMMERCE</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="24BC1T03(Fundamentals of Commerce) Model Question Paper.docx" download class="hover:text-white underline">📄 Model Question Paper</a></li>
+                    
+                        <li><a href="#" class="hover:text-white underline">📁 Unit I — Download PDF</a></li>
+                    
+                        <li><a href="unit-2.docx" download class="hover:text-white underline">📁 Unit II — Download PDF</a></li>
+                    
+                        <li><a href="unit-3.pdf" download class="hover:text-white underline">📁 Unit III — Download PDF</a></li>
+                    
+                        <li><a href="#" class="hover:text-white underline">📁 Unit IV — Download PDF</a></li>
+                    
+                        <li><a href="BCA commerce 5th unit material.pdf" download class="hover:text-white underline">📁 Unit V — Download PDF</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+
+    
+        <section id="resources" class="px-6 py-20 bg-[#0f1117]/80 backdrop-blur-sm">
+
+        
+            <div class="text-center mb-12">
+
+            
+                <h2 class="text-4xl font-extrabold mb-2">📚 Second Semester Resources</h2>
+
+            
+                <p class="text-gray-400 text-lg">explore notes & materials</p>
+                </div>
+
+        
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-cyan-400">All Subjects Modal Papers</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+
+                    
+                        <li><a href="24BC2T03(Business Organization).pdf" download class="hover:text-white underline">📄 Business Organization</a></li>
+
+                    
+                        <li><a href="model paper (computer organization).pdf" download class="hover:text-white underline">📄 Computer Organization</a></li>
+
+                    
+                        <li><a href="DM II SEM R24 (MODEL PAPER FINAL).pdf" download class="hover:text-white underline">📄 Discrete Mathematics</a></li>
+
+                    
+                        <li><a href="24BC2T05(Data_Structures)MODEL PAPER.pdf" download class="hover:text-white underline">📄 Data Structures</a></li>
+
+                    
+                        <li><a href="24BC2T02(Environmental Science).pdf" download class="hover:text-white underline">📄 Environmental Science</a></li>
+
+                    
+                        <li><a href="24BC2T07(Indian Constitution).pdf" download class="hover:text-white underline">📄 Indian Constitution</a></li>
+
+                    
+                        <li><a href="24BC2T06(OOPS Through C++).pdf" download class="hover:text-white underline">📄 OOPS Through C++</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-blue-400">C++ (OOPS)</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+
+                    
+                        <li><a href="OOPS THROUGH C++ UNIT-I.pdf" download class="hover:text-white underline">📄 Unit I – Download PDF</a></li>
+
+                    
+                        <li><a href="OOPS THROUGH C++ UNIT-II (1).pdf" download class="hover:text-white underline">📄 Unit II – Download PDF</a></li>
+
+                    
+                        <li><a href="OOPS THROUGH C++ UNIT-III(Operator Overloading).pdf" download class="hover:text-white underline">📄 Unit III – Operator Overloading</a></li>
+
+                    
+                        <li><a href="OOPS THROUGH C++ UNIT-III(Inheritance).pdf" download class="hover:text-white underline">📄 Unit III – Inheritance</a></li>
+
+                    
+                        <li><a href="OOPS THROUGH C++ UNIT-IV.pdf" download class="hover:text-white underline">📄 Unit IV – Download PDF</a></li>
+
+                    
+                        <li><a href="OOPS THROUGH C++ UNIT-V.pdf" download class="hover:text-white underline">📄 Unit V – Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-green-400">COMPUTER ORGANIZATION</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="Computer Organization (Unit-1).pdf" download class="hover:text-white underline">📄 Unit I – Download PDF</a></li>
+                    
+                        <li><a href="Computer Organization(UNIT-2).pdf" download class="hover:text-white underline">📄 Unit II – Download PDF</a></li>
+                    
+                        <li><a href="Computer Organization(Unit-3).pdf" download class="hover:text-white underline">📄 Unit III – Download PDF</a></li>
+                    
+                        <li><a href="Computer Organization (Unit-4).pdf" download class="hover:text-white underline">📄 Unit IV – Download PDF</a></li>
+                    
+                        <li><a href="Computer Organization(Unit-5).pdf" download class="hover:text-white underline">📄 Unit V – Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-pink-400">DM</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+
+                    
+                        <li><a href="Unit-I (DM).pdf" download class="hover:text-white underline">📄 Unit I – Download PDF</a></li>
+
+                    
+                        <li><a href="Unit-II (DM).pdf" download class="hover:text-white underline">📄 Unit II – Download PDF</a></li>
+
+                    
+                        <li><a href="UNIT-III (DM).pdf" download class="hover:text-white underline">📄 Unit III – Download PDF</a></li>
+
+                    
+                        <li><a href="UNIT-IV (DM).pdf" download class="hover:text-white underline">📄 Unit IV – Download PDF</a></li>
+
+                    
+                        <li><a href="UNIT-V (DM).pdf" download class="hover:text-white underline">📄 Unit V – Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-yellow-300">INDIAN CONSTITUTION</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+
+                    
+                        <li><a href="IC NOTES.pdf" download class="hover:text-white underline">📄 DOWNLOAD Notes</a></li>
+
+                    
+                        <li><a href="IC ESSAYS.pdf" download class="hover:text-white underline">📄 DOWNLOAD Essays</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-purple-400">BUSINESS ORGANIZATION</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+
+                    
+                        <li><a href="BO_UNIT-1.pdf" download class="hover:text-white underline">📄 Unit I – Download PDF</a></li>
+
+                    
+                        <li><a href="BO_UNIT-2.pdf" download class="hover:text-white underline">📄 Unit II – Download PDF</a></li>
+
+                    
+                        <li><a href="BO_UNIT-3.pdf" download class="hover:text-white underline">📄 Unit III – Download PDF</a></li>
+
+                    
+                        <li><a href="BO UNIT4.pdf" download class="hover:text-white underline">📄 Unit IV – Download PDF</a></li>
+
+                    
+                        <li><a href="Bo unit5.pdf" download class="hover:text-white underline">📄 Unit V – Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-green-400">ES</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+
+                    
+                        <li><a href="R-24 BCA ES U-I Multi diciplinary & Natural resources.pdf" download class="hover:text-white underline">📄 Unit I – Download PDF</a></li>
+
+                    
+                        <li><a href="R-24 BCA ES U-2 Ecosystems & Biodiversity (1).pdf" download class="hover:text-white underline">📄 Unit II – Download PDF</a></li>
+
+                    
+                        <li><a href="R-24 BCA ES U-3 Pollution & solid waste.pdf" download class="hover:text-white underline">📄 Unit III – Download PDF</a></li>
+
+                    
+                        <li><a href="R-24 BCA ES U-4 Social Issues & the Environment.pdf" download class="hover:text-white underline">📄 Unit IV – Download PDF</a></li>
+
+                    
+                        <li><a href="R-24 BCA ES U-5 Human Population and the Environment.pdf" download class="hover:text-white underline">📄 Unit V – Download PDF</a></li>
+                        </ul>
+                    </div>
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-pink-400">DATA STRUCTURES</h3>
+
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+
+                    
+                        <li><a href="DS_UNIT_1.pdf" download class="hover:text-white underline">📄 Unit I – Download PDF</a></li>
+
+                    
+                        <li><a href="DS_UNIT_2.pdf" download class="hover:text-white underline">📄 Unit II – Download PDF</a></li>
+
+                    
+                        <li><a href="DS-UNIT III.pdf" download class="hover:text-white underline">📄 Unit III – Download PDF</a></li>
+
+                    
+                        <li><a href="DS_UNIT_4.pdf" download class="hover:text-white underline">📄 Unit IV – Download PDF</a></li>
+
+                    
+                        <li><a href="DS _UNIT_V .pdf" download class="hover:text-white underline">📄 Unit V – Download PDF</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+    
+        <section id="labs-assignments" class="px-6 py-20 bg-[#0f1117]/80 backdrop-blur-sm">
+
+        
+            <div class="text-center mb-12">
+
+            
+                <h2 class="text-4xl font-extrabold mb-2">💻 Labs & Assignments</h2>
+
+            
+                <p class="text-gray-400 text-lg">Download lab materials and assignments</p>
+                </div>
+
+        
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-cyan-400">PROGRAMMING LABS</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="#" download class="hover:text-white underline">📁 Sem1</a></li>
+                        </ul>
+                    </div>
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-cyan-400">C++ LABS</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="uploaded:CPP Lab Exercise-14, 15.pdf" download class="hover:text-white underline">📁 CPP Lab Exercise 14, 15</a></li>
+                    
+                        <li><a href="uploaded:cpp lab questions.docx" download class="hover:text-white underline">📁 CPP Lab Questions</a></li>
+                    
+                        <li><a href="uploaded:cpplab 4,5.docx" download class="hover:text-white underline">📁 CPP Lab 4, 5</a></li>
+                    
+                        <li><a href="uploaded:cpplab11.docx" download class="hover:text-white underline">📁 CPP Lab 11</a></li>
+                        </ul>
+                    </div>
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-cyan-400">DATA STRUCTURES LABS</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="uploaded:DS_LAB_1.pdf" download class="hover:text-white underline">📁 DS Lab 1</a></li>
+                    
+                        <li><a href="uploaded:DS_LAB_2.pdf" download class="hover:text-white underline">📁 DS Lab 2</a></li>
+                    
+                        <li><a href="uploaded:DS_LAB_3_.pdf" download class="hover:text-white underline">📁 DS Lab 3</a></li>
+                    
+                        <li><a href="uploaded:DS_LAB_5.pdf" download class="hover:text-white underline">📁 DS Lab 5</a></li>
+                    
+                        <li><a href="uploaded:DS_LAB_6.pdf" download class="hover:text-white underline">📁 DS Lab 6</a></li>
+                    
+                        <li><a href="uploaded:DS_LAB_7.pdf" download class="hover:text-white underline">📁 DS Lab 7</a></li>
+                        </ul>
+                    </div>
+            
+                <div class="bg-[#1a1d25] p-6 rounded-xl shadow-lg hover:shadow-blue-600/30 transition">
+
+                
+                    <h3 class="text-2xl font-semibold mb-3 text-cyan-400">ASSIGNMENTS</h3>
+                
+                    <ul class="space-y-2 text-sm text-gray-300">
+                    
+                        <li><a href="#" download class="hover:text-white underline">📁 Sem1</a></li>
+                    
+                        <li><a href="#" download class="hover:text-white underline">📁 Sem2</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+
+    
+        <footer class="text-center text-gray-500 text-sm py-10">
+            © 2025 PRO@JAYADEEP. All rights reserved.         </footer>
+        </div>
+</body>
+
+</html>
